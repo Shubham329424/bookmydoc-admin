@@ -1,0 +1,17 @@
+<svg width="238" height="60" viewBox="0 0 238 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bookmydoc-admin-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5F6FFF"/>
+      <stop offset="100%" stop-color="#3E4FE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="6" width="48" height="48" rx="12" fill="url(#bookmydoc-admin-grad)"/>
+  <path d="M18 18C18 16.8954 18.8954 16 20 16H32C36.4183 16 40 19.5817 40 24V38C40 39.1046 39.1046 40 38 40H26C21.5817 40 18 36.4183 18 32V18Z" fill="white" fill-opacity="0.16"/>
+  <path d="M24 18.5V25H17.5V31H24V37.5H30V31H36.5V25H30V18.5H24Z" fill="white"/>
+  <path d="M52 12L60 16V46L52 42V12Z" fill="#AEBBFF"/>
+  <path d="M60 16L66 19V43L60 40V16Z" fill="#D6DEFF"/>
+
+  <text x="79" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#15224A">Book<tspan fill="#5F6FFF">MyDoc</tspan></text>
+  <text x="80" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.16em" fill="#6B7280">ADMIN PANEL</text>
+</svg>

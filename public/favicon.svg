@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bookmydoc-admin-favicon-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5F6FFF"/>
+      <stop offset="100%" stop-color="#3E4FE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bookmydoc-admin-favicon-grad)"/>
+  <path d="M22 18C22 16.8954 22.8954 16 24 16H34C38.4183 16 42 19.5817 42 24V40C42 41.1046 41.1046 42 40 42H30C25.5817 42 22 38.4183 22 34V18Z" fill="white" fill-opacity="0.18"/>
+  <path d="M28 18V25H21V31H28V38H34V31H41V25H34V18H28Z" fill="white"/>
+  <path d="M44 16L48 18V46L44 44V16Z" fill="#D6DEFF"/>
+</svg>
